@@ -1,10 +1,10 @@
-[build-system]
+﻿[build-system]
 requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "sf-smartseal"
-version = "3.0.0"
+version = "3.0.1"
 description = "Seal what you ship. A signed receipt so anyone can verify what they received."
 readme = "README.md"
 requires-python = ">=3.10"
